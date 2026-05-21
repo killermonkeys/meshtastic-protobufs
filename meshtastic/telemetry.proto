@@ -158,6 +158,16 @@ message EnvironmentMetrics {
    * One-wire temperature (*C)
    */
   repeated float one_wire_temperature = 23;
+
+  /*
+   * RAK5801 4-20mA loop current on port A0, in mA (raw; scale downstream)
+   */
+  optional float current_a0 = 24;
+
+  /*
+   * RAK5801 4-20mA loop current on port A1, in mA (raw; scale downstream)
+   */
+  optional float current_a1 = 25;
 }
 
 /*
@@ -891,6 +901,11 @@ enum TelemetrySensorType {
    * ICM-42607-P 6‑Axis IMU
    */
   ICM42607P = 53;
+
+  /*
+   * RAKWireless RAK5801 4-20mA analog interface module
+   */
+  RAK5801 = 54;
 }
 
 /*
